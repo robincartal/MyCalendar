@@ -1,0 +1,4 @@
+# gradlew doit garder des fins de ligne Unix pour rester exécutable hors Windows
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary

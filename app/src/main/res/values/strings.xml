@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyCalendar</string>
+    <string name="widget_name">Agenda mois</string>
+    <string name="widget_description">Le mois en grille, avec un maximum d\'événements par jour</string>
+</resources>
